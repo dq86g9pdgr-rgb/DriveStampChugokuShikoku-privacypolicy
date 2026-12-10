@@ -52,7 +52,7 @@ title: プライバシーポリシー
 
 ### Firebase（Google LLC）
 
-アプリの利用状況の分析、固まり・強制終了・動作の重さの調査、および遠隔設定のためにFirebase AnalyticsおよびFirebase Remote Configを使用します。端末情報、アプリの操作イベント、クラッシュ情報が取得・利用される場合があります。Firebaseの利用は、本アプリ用の設定が有効になった場合に限られます。
+アプリの利用状況の分析、固まり・強制終了・動作の重さの調査、および遠隔設定のためにFirebase AnalyticsおよびFirebase Remote Configを使用します。端末情報、アプリの操作イベント、クラッシュ情報が取得・利用される場合があります。
 
 - Google プライバシーポリシー: https://policies.google.com/privacy
 
